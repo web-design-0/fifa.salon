@@ -1,0 +1,6 @@
+{
+  "name": "FiFa — Салон краси м. Харків",
+  "description": "Салон краси FiFa у Харкові: перукарські послуги, манікюр, педикюр, нарощування нігтів, косметологія, візаж, перманентний макіяж та онлайн-запис із калькулятором вартості.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
